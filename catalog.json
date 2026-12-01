@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "total": 60,
- "done": 29,
+ "done": 30,
  "latest": {
-  "id": "L29",
-  "date": "2026-11-30",
-  "title": "供应链四问：给“卡脖子”打分",
-  "url": "lessons/L29.html"
+  "id": "L30",
+  "date": "2026-12-01",
+  "title": "错误定价三类：相对价值、量化 Bug、机械性恐慌",
+  "url": "lessons/L30.html"
  },
  "modules": [
   {
@@ -243,7 +243,9 @@
     {
      "id": "L30",
      "title": "错误定价三类：相对价值、量化 Bug、机械性恐慌",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-01",
+     "url": "lessons/L30.html"
     },
     {
      "id": "L31",
