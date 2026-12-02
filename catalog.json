@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "total": 60,
- "done": 30,
+ "done": 31,
  "latest": {
-  "id": "L30",
-  "date": "2026-12-01",
-  "title": "错误定价三类：相对价值、量化 Bug、机械性恐慌",
-  "url": "lessons/L30.html"
+  "id": "L31",
+  "date": "2026-12-02",
+  "title": "十倍测算：反推目标市值与行业天花板",
+  "url": "lessons/L31.html"
  },
  "modules": [
   {
@@ -250,7 +250,9 @@
     {
      "id": "L31",
      "title": "十倍测算：反推目标市值与行业天花板",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-02",
+     "url": "lessons/L31.html"
     },
     {
      "id": "L32",
