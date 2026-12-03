@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "total": 60,
- "done": 31,
+ "done": 32,
  "latest": {
-  "id": "L31",
-  "date": "2026-12-02",
-  "title": "十倍测算：反推目标市值与行业天花板",
-  "url": "lessons/L31.html"
+  "id": "L32",
+  "date": "2026-12-03",
+  "title": "AI 魔鬼代言人：给论点做压力测试",
+  "url": "lessons/L32.html"
  },
  "modules": [
   {
@@ -257,7 +257,9 @@
     {
      "id": "L32",
      "title": "AI 魔鬼代言人：给论点做压力测试",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-03",
+     "url": "lessons/L32.html"
     }
    ]
   },
