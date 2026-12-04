@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "total": 60,
- "done": 32,
+ "done": 33,
  "latest": {
-  "id": "L32",
-  "date": "2026-12-03",
-  "title": "AI 魔鬼代言人：给论点做压力测试",
-  "url": "lessons/L32.html"
+  "id": "L33",
+  "date": "2026-12-04",
+  "title": "财报精读：从三张表找出真问题",
+  "url": "lessons/L33.html"
  },
  "modules": [
   {
@@ -270,7 +270,9 @@
     {
      "id": "L33",
      "title": "财报精读：从三张表找出真问题",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-04",
+     "url": "lessons/L33.html"
     },
     {
      "id": "L34",
