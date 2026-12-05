@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "total": 60,
  "done": 33,
  "latest": {
-  "id": "L33",
-  "date": "2026-12-04",
-  "title": "财报精读：从三张表找出真问题",
-  "url": "lessons/L33.html"
+  "id": "W07",
+  "date": "2026-12-05",
+  "title": "第 7 次复习（L29–L33）",
+  "url": "reviews/W07.html"
  },
  "modules": [
   {
@@ -518,6 +518,20 @@
    ],
    "covers_display": "L19–L28",
    "url": "reviews/W06.html"
+  },
+  {
+   "id": "W07",
+   "date": "2026-12-05",
+   "title": "第 7 次复习（L29–L33）",
+   "covers": [
+    "L29",
+    "L30",
+    "L31",
+    "L32",
+    "L33"
+   ],
+   "covers_display": "L29–L33",
+   "url": "reviews/W07.html"
   }
  ],
  "extras": [
