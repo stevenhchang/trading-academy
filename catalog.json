@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "total": 60,
- "done": 33,
+ "done": 34,
  "latest": {
-  "id": "W07",
-  "date": "2026-12-05",
-  "title": "第 7 次复习（L29–L33）",
-  "url": "reviews/W07.html"
+  "id": "L34",
+  "date": "2026-12-07",
+  "title": "反向 DCF：股价里隐含了多少增长",
+  "url": "lessons/L34.html"
  },
  "modules": [
   {
@@ -277,7 +277,9 @@
     {
      "id": "L34",
      "title": "反向 DCF：股价里隐含了多少增长",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-07",
+     "url": "lessons/L34.html"
     },
     {
      "id": "L35",
