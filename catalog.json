@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "total": 60,
- "done": 34,
+ "done": 35,
  "latest": {
-  "id": "L34",
-  "date": "2026-12-07",
-  "title": "反向 DCF：股价里隐含了多少增长",
-  "url": "lessons/L34.html"
+  "id": "L35",
+  "date": "2026-12-08",
+  "title": "相对估值：PE、EV/EBITDA、PEG 的陷阱",
+  "url": "lessons/L35.html"
  },
  "modules": [
   {
@@ -284,7 +284,9 @@
     {
      "id": "L35",
      "title": "相对估值：PE、EV/EBITDA、PEG 的陷阱",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-08",
+     "url": "lessons/L35.html"
     },
     {
      "id": "L36",
