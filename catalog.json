@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "total": 60,
- "done": 35,
+ "done": 36,
  "latest": {
-  "id": "L35",
-  "date": "2026-12-08",
-  "title": "相对估值：PE、EV/EBITDA、PEG 的陷阱",
-  "url": "lessons/L35.html"
+  "id": "L36",
+  "date": "2026-12-09",
+  "title": "预期差：财报超预期为什么还会跌",
+  "url": "lessons/L36.html"
  },
  "modules": [
   {
@@ -291,7 +291,9 @@
     {
      "id": "L36",
      "title": "预期差：财报超预期为什么还会跌",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-09",
+     "url": "lessons/L36.html"
     },
     {
      "id": "L37",
