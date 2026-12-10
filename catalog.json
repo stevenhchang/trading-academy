@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "total": 60,
- "done": 36,
+ "done": 37,
  "latest": {
-  "id": "L36",
-  "date": "2026-12-09",
-  "title": "预期差：财报超预期为什么还会跌",
-  "url": "lessons/L36.html"
+  "id": "L37",
+  "date": "2026-12-10",
+  "title": "财报后漂移（PEAD）",
+  "url": "lessons/L37.html"
  },
  "modules": [
   {
@@ -298,7 +298,9 @@
     {
      "id": "L37",
      "title": "财报后漂移（PEAD）",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-10",
+     "url": "lessons/L37.html"
     },
     {
      "id": "L38",
