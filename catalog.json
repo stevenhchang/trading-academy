@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "total": 60,
- "done": 37,
+ "done": 38,
  "latest": {
-  "id": "L37",
-  "date": "2026-12-10",
-  "title": "财报后漂移（PEAD）",
-  "url": "lessons/L37.html"
+  "id": "L38",
+  "date": "2026-12-11",
+  "title": "周期股估值：高 PE 买、低 PE 卖",
+  "url": "lessons/L38.html"
  },
  "modules": [
   {
@@ -305,7 +305,9 @@
     {
      "id": "L38",
      "title": "周期股估值：高 PE 买、低 PE 卖",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-11",
+     "url": "lessons/L38.html"
     }
    ]
   },
