@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "total": 60,
  "done": 38,
  "latest": {
-  "id": "L38",
-  "date": "2026-12-11",
-  "title": "周期股估值：高 PE 买、低 PE 卖",
-  "url": "lessons/L38.html"
+  "id": "W08",
+  "date": "2026-12-12",
+  "title": "第 8 次复习（L34–L38）",
+  "url": "reviews/W08.html"
  },
  "modules": [
   {
@@ -542,6 +542,20 @@
    ],
    "covers_display": "L29–L33",
    "url": "reviews/W07.html"
+  },
+  {
+   "id": "W08",
+   "date": "2026-12-12",
+   "title": "第 8 次复习（L34–L38）",
+   "covers": [
+    "L34",
+    "L35",
+    "L36",
+    "L37",
+    "L38"
+   ],
+   "covers_display": "L34–L38",
+   "url": "reviews/W08.html"
   }
  ],
  "extras": [
