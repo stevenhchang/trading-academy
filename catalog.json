@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "total": 60,
- "done": 38,
+ "done": 39,
  "latest": {
-  "id": "W08",
-  "date": "2026-12-12",
-  "title": "第 8 次复习（L34–L38）",
-  "url": "reviews/W08.html"
+  "id": "L39",
+  "date": "2026-12-15",
+  "title": "美林投资时钟：增长 × 通胀四象限",
+  "url": "lessons/L39.html"
  },
  "modules": [
   {
@@ -318,7 +318,9 @@
     {
      "id": "L39",
      "title": "美林投资时钟：增长 × 通胀四象限",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-15",
+     "url": "lessons/L39.html"
     },
     {
      "id": "L40",
