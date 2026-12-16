@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "total": 60,
- "done": 39,
+ "done": 40,
  "latest": {
-  "id": "L39",
-  "date": "2026-12-15",
-  "title": "美林投资时钟：增长 × 通胀四象限",
-  "url": "lessons/L39.html"
+  "id": "L40",
+  "date": "2026-12-16",
+  "title": "美元微笑理论",
+  "url": "lessons/L40.html"
  },
  "modules": [
   {
@@ -325,7 +325,9 @@
     {
      "id": "L40",
      "title": "美元微笑理论",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-16",
+     "url": "lessons/L40.html"
     },
     {
      "id": "L41",
