@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "total": 60,
- "done": 40,
+ "done": 41,
  "latest": {
-  "id": "L40",
-  "date": "2026-12-16",
-  "title": "美元微笑理论",
-  "url": "lessons/L40.html"
+  "id": "L41",
+  "date": "2026-12-17",
+  "title": "利差与实际利率：资产定价的锚",
+  "url": "lessons/L41.html"
  },
  "modules": [
   {
@@ -332,7 +332,9 @@
     {
      "id": "L41",
      "title": "利差与实际利率：资产定价的锚",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-17",
+     "url": "lessons/L41.html"
     },
     {
      "id": "L42",
