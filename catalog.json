@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "total": 60,
- "done": 41,
+ "done": 42,
  "latest": {
-  "id": "L41",
-  "date": "2026-12-17",
-  "title": "利差与实际利率：资产定价的锚",
-  "url": "lessons/L41.html"
+  "id": "L42",
+  "date": "2026-12-18",
+  "title": "净流动性：Fed 资产负债表、TGA 与逆回购",
+  "url": "lessons/L42.html"
  },
  "modules": [
   {
@@ -339,7 +339,9 @@
     {
      "id": "L42",
      "title": "净流动性：Fed 资产负债表、TGA 与逆回购",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-18",
+     "url": "lessons/L42.html"
     },
     {
      "id": "L43",
