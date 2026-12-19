@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "total": 60,
  "done": 42,
  "latest": {
-  "id": "L42",
-  "date": "2026-12-18",
-  "title": "净流动性：Fed 资产负债表、TGA 与逆回购",
-  "url": "lessons/L42.html"
+  "id": "W09",
+  "date": "2026-12-19",
+  "title": "第 9 次复习（L39–L42）",
+  "url": "reviews/W09.html"
  },
  "modules": [
   {
@@ -564,6 +564,19 @@
    ],
    "covers_display": "L34–L38",
    "url": "reviews/W08.html"
+  },
+  {
+   "id": "W09",
+   "date": "2026-12-19",
+   "title": "第 9 次复习（L39–L42）",
+   "covers": [
+    "L39",
+    "L40",
+    "L41",
+    "L42"
+   ],
+   "covers_display": "L39–L42",
+   "url": "reviews/W09.html"
   }
  ],
  "extras": [
