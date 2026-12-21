@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "total": 60,
- "done": 42,
+ "done": 43,
  "latest": {
-  "id": "W09",
-  "date": "2026-12-19",
-  "title": "第 9 次复习（L39–L42）",
-  "url": "reviews/W09.html"
+  "id": "L43",
+  "date": "2026-12-21",
+  "title": "收益率曲线：倒挂、解除倒挂与衰退信号",
+  "url": "lessons/L43.html"
  },
  "modules": [
   {
@@ -346,7 +346,9 @@
     {
      "id": "L43",
      "title": "收益率曲线：倒挂、解除倒挂与衰退信号",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-21",
+     "url": "lessons/L43.html"
     },
     {
      "id": "L44",
