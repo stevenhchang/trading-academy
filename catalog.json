@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "total": 60,
- "done": 45,
+ "done": 46,
  "latest": {
-  "id": "L45",
-  "date": "2026-12-23",
-  "title": "霍华德·马克斯的周期与钟摆",
-  "url": "lessons/L45.html"
+  "id": "L46",
+  "date": "2026-12-24",
+  "title": "期权信号：Put/Call 比率与隐含波动率",
+  "url": "lessons/L46.html"
  },
  "modules": [
   {
@@ -373,7 +373,9 @@
     {
      "id": "L46",
      "title": "期权信号：Put/Call 比率与隐含波动率",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-24",
+     "url": "lessons/L46.html"
     },
     {
      "id": "L47",
