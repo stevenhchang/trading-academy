@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "total": 60,
- "done": 46,
+ "done": 47,
  "latest": {
-  "id": "L46",
-  "date": "2026-12-24",
-  "title": "期权信号：Put/Call 比率与隐含波动率",
-  "url": "lessons/L46.html"
+  "id": "L47",
+  "date": "2026-12-25",
+  "title": "Gamma 敞口：做市商对冲如何放大或钉住行情",
+  "url": "lessons/L47.html"
  },
  "modules": [
   {
@@ -380,7 +380,9 @@
     {
      "id": "L47",
      "title": "Gamma 敞口：做市商对冲如何放大或钉住行情",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-25",
+     "url": "lessons/L47.html"
     },
     {
      "id": "L48",
