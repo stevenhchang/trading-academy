@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "total": 60,
  "done": 47,
  "latest": {
-  "id": "L47",
-  "date": "2026-12-25",
-  "title": "Gamma 敞口：做市商对冲如何放大或钉住行情",
-  "url": "lessons/L47.html"
+  "id": "W10",
+  "date": "2026-12-26",
+  "title": "第 10 次复习（L43–L47）",
+  "url": "reviews/W10.html"
  },
  "modules": [
   {
@@ -587,6 +587,20 @@
    ],
    "covers_display": "L39–L42",
    "url": "reviews/W09.html"
+  },
+  {
+   "id": "W10",
+   "date": "2026-12-26",
+   "title": "第 10 次复习（L43–L47）",
+   "covers": [
+    "L43",
+    "L44",
+    "L45",
+    "L46",
+    "L47"
+   ],
+   "covers_display": "L43–L47",
+   "url": "reviews/W10.html"
   }
  ],
  "extras": [
