@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-29",
  "total": 60,
- "done": 47,
+ "done": 48,
  "latest": {
-  "id": "W10",
-  "date": "2026-12-26",
-  "title": "第 10 次复习（L43–L47）",
-  "url": "reviews/W10.html"
+  "id": "L48",
+  "date": "2026-12-29",
+  "title": "空头与轧空：空头比率、借券成本与 GME",
+  "url": "lessons/L48.html"
  },
  "modules": [
   {
@@ -387,7 +387,9 @@
     {
      "id": "L48",
      "title": "空头与轧空：空头比率、借券成本与 GME",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-29",
+     "url": "lessons/L48.html"
     },
     {
      "id": "L49",
