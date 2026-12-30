@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "total": 60,
- "done": 48,
+ "done": 49,
  "latest": {
-  "id": "L48",
-  "date": "2026-12-29",
-  "title": "空头与轧空：空头比率、借券成本与 GME",
-  "url": "lessons/L48.html"
+  "id": "L49",
+  "date": "2026-12-30",
+  "title": "机构持仓：13F 的用途与 45 天时滞",
+  "url": "lessons/L49.html"
  },
  "modules": [
   {
@@ -394,7 +394,9 @@
     {
      "id": "L49",
      "title": "机构持仓：13F 的用途与 45 天时滞",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-30",
+     "url": "lessons/L49.html"
     },
     {
      "id": "L50",
