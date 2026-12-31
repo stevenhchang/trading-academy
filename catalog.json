@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "total": 60,
- "done": 49,
+ "done": 50,
  "latest": {
-  "id": "L49",
-  "date": "2026-12-30",
-  "title": "机构持仓：13F 的用途与 45 天时滞",
-  "url": "lessons/L49.html"
+  "id": "L50",
+  "date": "2026-12-31",
+  "title": "ETF 资金流与被动投资的影响",
+  "url": "lessons/L50.html"
  },
  "modules": [
   {
@@ -401,7 +401,9 @@
     {
      "id": "L50",
      "title": "ETF 资金流与被动投资的影响",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2026-12-31",
+     "url": "lessons/L50.html"
     },
     {
      "id": "L51",
