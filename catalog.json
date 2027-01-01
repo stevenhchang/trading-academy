@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "total": 60,
- "done": 50,
+ "done": 51,
  "latest": {
-  "id": "L50",
-  "date": "2026-12-31",
-  "title": "ETF 资金流与被动投资的影响",
-  "url": "lessons/L50.html"
+  "id": "L51",
+  "date": "2027-01-01",
+  "title": "A股特色机制：涨跌停、北向资金、融资融券",
+  "url": "lessons/L51.html"
  },
  "modules": [
   {
@@ -408,7 +408,9 @@
     {
      "id": "L51",
      "title": "A股特色机制：涨跌停、北向资金、融资融券",
-     "status": "upcoming"
+     "status": "done",
+     "date": "2027-01-01",
+     "url": "lessons/L51.html"
     }
    ]
   },
