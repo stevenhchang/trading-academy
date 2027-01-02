@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "total": 60,
  "done": 51,
  "latest": {
-  "id": "L51",
-  "date": "2027-01-01",
-  "title": "A股特色机制：涨跌停、北向资金、融资融券",
-  "url": "lessons/L51.html"
+  "id": "W11",
+  "date": "2027-01-02",
+  "title": "第 11 次复习（L48–L51）",
+  "url": "reviews/W11.html"
  },
  "modules": [
   {
@@ -609,6 +609,19 @@
    ],
    "covers_display": "L43–L47",
    "url": "reviews/W10.html"
+  },
+  {
+   "id": "W11",
+   "date": "2027-01-02",
+   "title": "第 11 次复习（L48–L51）",
+   "covers": [
+    "L48",
+    "L49",
+    "L50",
+    "L51"
+   ],
+   "covers_display": "L48–L51",
+   "url": "reviews/W11.html"
   }
  ],
  "extras": [
